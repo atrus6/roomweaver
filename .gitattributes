@@ -1,0 +1,8 @@
+# Normalize line endings for all text files
+* text=auto eol=lf
+
+# Only the addon itself goes into the Asset Store / Asset Library download
+/** export-ignore
+/addons !export-ignore
+/addons/roomweaver !export-ignore
+/addons/roomweaver/** !export-ignore
